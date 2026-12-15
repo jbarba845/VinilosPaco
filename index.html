@@ -55,9 +55,13 @@
             </figure>
         </section>
 
+        <!-- Catálogo -->
         <section class="seccion" id="catalogo">
-            <h2>Catálogo</h2>
-            <p class="seccion-intro">Una selección de los discos que tenemos ahora mismo en tienda.</p>
+            <header class="seccion-cabecera">
+                <span class="antetitulo">Nuestra colección</span>
+                <h2>Catálogo</h2>
+                <p class="seccion-intro">Una selección de los discos que tenemos ahora mismo en tienda.</p>
+            </header>
             <div class="catalogo-grid">
                 <article class="disco-card">
                     <div class="disco" style="--etiqueta: #c0392b;"></div>
@@ -98,19 +102,55 @@
             </div>
         </section>
 
+        <!-- Novedades -->
         <section class="seccion" id="novedades">
-            <h2>Novedades</h2>
-            <p class="seccion-intro">Lo último que ha llegado a la tienda esta semana.</p>
+            <header class="seccion-cabecera">
+                <span class="antetitulo">Recién llegados</span>
+                <h2>Novedades</h2>
+                <p class="seccion-intro">Lo último que ha llegado a la tienda esta semana.</p>
+            </header>
             <ul class="novedades-lista">
-                <li><strong>Kind of Blue</strong> · Miles Davis — reedición en vinilo de 180 g.</li>
-                <li><strong>Blue</strong> · Joni Mitchell — prensada americana de 1971.</li>
-                <li><strong>London Calling</strong> · The Clash — doble LP con encarte original.</li>
-                <li><strong>Random Access Memories</strong> · Daft Punk — edición 10.º aniversario.</li>
+                <li>
+                    <span class="etiqueta-nuevo">Nuevo</span>
+                    <div>
+                        <strong>Kind of Blue</strong>
+                        <span class="novedad-artista">Miles Davis</span>
+                        <p>Reedición en vinilo de 180 g.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="etiqueta-nuevo">Nuevo</span>
+                    <div>
+                        <strong>Blue</strong>
+                        <span class="novedad-artista">Joni Mitchell</span>
+                        <p>Prensada americana de 1971.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="etiqueta-nuevo">Nuevo</span>
+                    <div>
+                        <strong>London Calling</strong>
+                        <span class="novedad-artista">The Clash</span>
+                        <p>Doble LP con encarte original.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="etiqueta-nuevo">Nuevo</span>
+                    <div>
+                        <strong>Random Access Memories</strong>
+                        <span class="novedad-artista">Daft Punk</span>
+                        <p>Edición 10.º aniversario.</p>
+                    </div>
+                </li>
             </ul>
         </section>
 
-        <section class="historia" id="historia">
-            <h2>La historia de Queen</h2>
+        <!-- Historia -->
+        <section class="seccion historia" id="historia">
+            <header class="seccion-cabecera">
+                <span class="antetitulo">El artista</span>
+                <h2>La historia de Queen</h2>
+            </header>
             <p>
                 Queen nació en Londres en 1970, cuando Freddie Mercury se unió a Brian May y
                 Roger Taylor. Un año después llegó el bajista John Deacon y la formación
@@ -123,36 +163,93 @@
                 como uno de los mejores directos de la historia del rock.
             </p>
             <div class="video">
-                <iframe src="https://www.youtube.com/embed/fJ9rUzIMcZQ" title="Queen - Bohemian Rhapsody (vídeo oficial)" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/fJ9rUzIMcZQ" title="Queen - Bohemian Rhapsody (vídeo oficial)" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
         </section>
 
-        <section class="seccion" id="sobre-nosotros">
-            <h2>Sobre nosotros</h2>
-            <p>
-                Surco Lento abrió sus puertas en 2009 en el centro de Valencia con una idea
-                sencilla: que cada disco que sale de la tienda llegue revisado, limpio y listo
-                para sonar como el primer día.
-            </p>
-            <p>
-                Buscamos primeras ediciones, prensadas especiales y discos difíciles de
-                encontrar, y también tenemos reediciones nuevas para quien empieza su colección.
-            </p>
+        <!-- Sobre nosotros -->
+        <section class="seccion seccion-oscura" id="sobre-nosotros">
+            <header class="seccion-cabecera">
+                <span class="antetitulo">Quiénes somos</span>
+                <h2>Sobre nosotros</h2>
+            </header>
+            <div class="nosotros-grid">
+                <div class="nosotros-texto">
+                    <p>
+                        Surco Lento abrió sus puertas en 2009 en el centro de Valencia con una idea
+                        sencilla: que cada disco que sale de la tienda llegue revisado, limpio y listo
+                        para sonar como el primer día.
+                    </p>
+                    <p>
+                        Buscamos primeras ediciones, prensadas especiales y discos difíciles de
+                        encontrar, y también tenemos reediciones nuevas para quien empieza su colección.
+                    </p>
+                    <blockquote class="cita">
+                        “Un disco no se vende: se le busca una casa nueva donde seguir sonando.”
+                    </blockquote>
+                </div>
+                <ul class="nosotros-datos">
+                    <li>
+                        <strong>2009</strong>
+                        <span>Abrimos en Valencia</span>
+                    </li>
+                    <li>
+                        <strong>+2.000</strong>
+                        <span>Discos en tienda</span>
+                    </li>
+                    <li>
+                        <strong>24 h</strong>
+                        <span>Envío a toda España</span>
+                    </li>
+                </ul>
+            </div>
         </section>
 
+        <!-- Contacto -->
         <section class="seccion" id="contacto">
-            <h2>Contacto</h2>
+            <header class="seccion-cabecera">
+                <span class="antetitulo">Hablemos</span>
+                <h2>Contacto</h2>
+                <p class="seccion-intro">¿Buscas un disco concreto o quieres vendernos tu colección? Escríbenos.</p>
+            </header>
             <div class="contacto-grid">
-                <div>
-                    <h3>Visítanos</h3>
-                    <p>C/ de la Aguja, 33<br>Valencia</p>
-                    <p>Lunes a sábado, de 10:00 a 20:00</p>
+                <div class="contacto-info">
+                    <div class="contacto-item">
+                        <span class="contacto-icono" aria-hidden="true">📍</span>
+                        <div>
+                            <h3>Tienda</h3>
+                            <p>C/ de la Aguja, 33 · Valencia</p>
+                        </div>
+                    </div>
+                    <div class="contacto-item">
+                        <span class="contacto-icono" aria-hidden="true">🕒</span>
+                        <div>
+                            <h3>Horario</h3>
+                            <p>Lunes a sábado, de 10:00 a 20:00</p>
+                        </div>
+                    </div>
+                    <div class="contacto-item">
+                        <span class="contacto-icono" aria-hidden="true">✉️</span>
+                        <div>
+                            <h3>Correo</h3>
+                            <p><a href="mailto:hola@surcolento.es">hola@surcolento.es</a></p>
+                        </div>
+                    </div>
+                    <div class="mapa">
+                        <iframe src="https://www.google.com/maps?q=Valencia,Espa%C3%B1a&output=embed" title="Mapa de Valencia" loading="lazy"></iframe>
+                    </div>
                 </div>
-                <div>
-                    <h3>Escríbenos</h3>
-                    <p><a href="mailto:hola@surcolento.es">hola@surcolento.es</a></p>
-                    <p>Te respondemos en menos de 24 horas.</p>
-                </div>
+
+                <form class="contacto-form">
+                    <h3>Envíanos un mensaje</h3>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Tu nombre" required>
+                    <label for="correo-contacto">Correo</label>
+                    <input type="email" id="correo-contacto" placeholder="tu@correo.com" required>
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" rows="5" placeholder="¿Qué disco estás buscando?" required></textarea>
+                    <button type="submit">Enviar mensaje</button>
+                </form>
             </div>
         </section>
 
