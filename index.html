@@ -13,14 +13,14 @@
 
     <!-- Menú lateral -->
     <aside class="menu-lateral">
-        <a href="#" class="logo">Surco<br>Lento</a>
+        <a href="#inicio" class="logo">Surco<br>Lento</a>
         <nav>
             <ul>
-                <li><a href="#" class="activo">Inicio</a></li>
-                <li><a href="#">Catálogo</a></li>
-                <li><a href="#">Novedades</a></li>
+                <li><a href="#inicio" class="activo">Inicio</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#novedades">Novedades</a></li>
                 <li><a href="#sobre-nosotros">Sobre nosotros</a></li>
-                <li><a href="#">Contacto</a></li>
+                <li><a href="#contacto">Contacto</a></li>
             </ul>
         </nav>
         <p class="direccion">C/ de la Aguja, 33<br>Valencia</p>
@@ -29,7 +29,7 @@
     <!-- Contenido principal -->
     <main class="contenido">
 
-        <section class="portada">
+        <section class="portada" id="inicio">
             <div class="portada-texto">
                 <h1>Pieza única: primera edición de A Night at the Opera</h1>
                 <p class="descripcion">
@@ -47,12 +47,66 @@
                     <p class="precio-antes">Antes 229 €</p>
                     <p class="precio">189 €</p>
                     <span class="precio-nota">Ejemplar único en tienda</span>
-                    <a href="#" class="boton-comprar">Comprar ahora</a>
+                    <a href="#contacto" class="boton-comprar">Comprar ahora</a>
                 </div>
             </div>
             <figure class="portada-imagen">
                 <img src="img/vinilo-queen.svg" alt="Vinilo de A Night at the Opera de Queen">
             </figure>
+        </section>
+
+        <section class="seccion" id="catalogo">
+            <h2>Catálogo</h2>
+            <p class="seccion-intro">Una selección de los discos que tenemos ahora mismo en tienda.</p>
+            <div class="catalogo-grid">
+                <article class="disco-card">
+                    <div class="disco" style="--etiqueta: #c0392b;"></div>
+                    <h3>The Dark Side of the Moon</h3>
+                    <p class="disco-artista">Pink Floyd · 1973</p>
+                    <p class="disco-precio">34 €</p>
+                </article>
+                <article class="disco-card">
+                    <div class="disco" style="--etiqueta: #E9B949;"></div>
+                    <h3>Rumours</h3>
+                    <p class="disco-artista">Fleetwood Mac · 1977</p>
+                    <p class="disco-precio">29 €</p>
+                </article>
+                <article class="disco-card">
+                    <div class="disco" style="--etiqueta: #2e86ab;"></div>
+                    <h3>Led Zeppelin IV</h3>
+                    <p class="disco-artista">Led Zeppelin · 1971</p>
+                    <p class="disco-precio">32 €</p>
+                </article>
+                <article class="disco-card">
+                    <div class="disco" style="--etiqueta: #27ae60;"></div>
+                    <h3>Abbey Road</h3>
+                    <p class="disco-artista">The Beatles · 1969</p>
+                    <p class="disco-precio">36 €</p>
+                </article>
+                <article class="disco-card">
+                    <div class="disco" style="--etiqueta: #8e44ad;"></div>
+                    <h3>Thriller</h3>
+                    <p class="disco-artista">Michael Jackson · 1982</p>
+                    <p class="disco-precio">27 €</p>
+                </article>
+                <article class="disco-card">
+                    <div class="disco" style="--etiqueta: #e67e22;"></div>
+                    <h3>Nevermind</h3>
+                    <p class="disco-artista">Nirvana · 1991</p>
+                    <p class="disco-precio">28 €</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion" id="novedades">
+            <h2>Novedades</h2>
+            <p class="seccion-intro">Lo último que ha llegado a la tienda esta semana.</p>
+            <ul class="novedades-lista">
+                <li><strong>Kind of Blue</strong> · Miles Davis — reedición en vinilo de 180 g.</li>
+                <li><strong>Blue</strong> · Joni Mitchell — prensada americana de 1971.</li>
+                <li><strong>London Calling</strong> · The Clash — doble LP con encarte original.</li>
+                <li><strong>Random Access Memories</strong> · Daft Punk — edición 10.º aniversario.</li>
+            </ul>
         </section>
 
         <section class="historia" id="historia">
@@ -70,6 +124,35 @@
             </p>
             <div class="video">
                 <iframe src="https://www.youtube.com/embed/fJ9rUzIMcZQ" title="Queen - Bohemian Rhapsody (vídeo oficial)" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section class="seccion" id="sobre-nosotros">
+            <h2>Sobre nosotros</h2>
+            <p>
+                Surco Lento abrió sus puertas en 2009 en el centro de Valencia con una idea
+                sencilla: que cada disco que sale de la tienda llegue revisado, limpio y listo
+                para sonar como el primer día.
+            </p>
+            <p>
+                Buscamos primeras ediciones, prensadas especiales y discos difíciles de
+                encontrar, y también tenemos reediciones nuevas para quien empieza su colección.
+            </p>
+        </section>
+
+        <section class="seccion" id="contacto">
+            <h2>Contacto</h2>
+            <div class="contacto-grid">
+                <div>
+                    <h3>Visítanos</h3>
+                    <p>C/ de la Aguja, 33<br>Valencia</p>
+                    <p>Lunes a sábado, de 10:00 a 20:00</p>
+                </div>
+                <div>
+                    <h3>Escríbenos</h3>
+                    <p><a href="mailto:hola@surcolento.es">hola@surcolento.es</a></p>
+                    <p>Te respondemos en menos de 24 horas.</p>
+                </div>
             </div>
         </section>
 
@@ -100,9 +183,9 @@
                 <div>
                     <h3>Síguenos</h3>
                     <ul class="pie-redes">
-                        <li><a href="#">Instagram</a></li>
-                        <li><a href="#">Facebook</a></li>
-                        <li><a href="#">YouTube</a></li>
+                        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
                     </ul>
                 </div>
                 <div>
