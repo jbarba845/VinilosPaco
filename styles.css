@@ -37,28 +37,99 @@ a:focus-visible {
     outline-offset: 3px;
 }
 
-/* ===== Menú lateral ===== */
+/* ===== Menú lateral desplegable ===== */
 .menu-lateral {
-    width: 220px;
-    flex-shrink: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 240px;
+    height: 100vh;
     display: flex;
     flex-direction: column;
     gap: 2.5rem;
-    padding: 2rem 1.5rem;
-    background-color: var(--azul-tinta);
+    padding: 5.5rem 1.5rem 2rem;
+    overflow-y: auto;
+    background-color: var(--negro);
+    border-right: 3px solid var(--dorado);
     color: var(--papel);
-    position: sticky;
-    top: 0;
-    height: 100vh;
+    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.25);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+body.menu-cerrado .menu-lateral {
+    transform: translateX(-100%);
+    box-shadow: none;
+}
+
+/* Botón hamburguesa */
+.boton-menu {
+    position: fixed;
+    top: 1.25rem;
+    left: 1.25rem;
+    z-index: 101;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background-color: var(--mostaza);
+    border: none;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.boton-menu:hover {
+    transform: scale(1.08);
+}
+
+.boton-menu:focus-visible {
+    outline: 3px solid var(--papel);
+    outline-offset: 3px;
+}
+
+.boton-menu .barra {
+    width: 22px;
+    height: 3px;
+    background-color: var(--azul-tinta);
+    border-radius: 2px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Con el menú abierto, las barras forman una X */
+body:not(.menu-cerrado) .boton-menu .barra:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+body:not(.menu-cerrado) .boton-menu .barra:nth-child(2) {
+    opacity: 0;
+}
+
+body:not(.menu-cerrado) .boton-menu .barra:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
 }
 
 .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
     font-family: var(--fuente-titulos);
     font-weight: 800;
-    font-size: 1.75rem;
+    font-size: 1.6rem;
     line-height: 1;
     color: var(--mostaza);
     text-decoration: none;
+}
+
+.logo-disco {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    animation: girar 8s linear infinite;
 }
 
 .menu-lateral ul {
@@ -70,18 +141,20 @@ a:focus-visible {
 
 .menu-lateral nav a {
     display: block;
-    padding: 0.4rem 0.75rem;
+    padding: 0.5rem 0.75rem;
     font-family: var(--fuente-titulos);
-    font-size: 1rem;
+    font-size: 1.05rem;
     color: var(--papel);
     text-decoration: none;
     border-left: 3px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease, padding-left 0.2s ease;
 }
 
 .menu-lateral nav a:hover,
 .menu-lateral nav a.activo {
     border-left-color: var(--mostaza);
     color: var(--mostaza);
+    padding-left: 1.1rem;
 }
 
 .direccion {
@@ -91,11 +164,87 @@ a:focus-visible {
     opacity: 0.7;
 }
 
+/* Acordeón "leer más" */
+.acordeon {
+    padding: 1rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    border: 1px solid rgba(201, 162, 39, 0.4);
+    border-radius: 6px;
+}
+
+.acordeon-titulo {
+    margin-bottom: 0.3rem;
+    font-family: var(--fuente-coleccion);
+    font-size: 1.1rem;
+    color: var(--dorado);
+}
+
+.acordeon details {
+    margin-top: 0.6rem;
+}
+
+.acordeon summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--mostaza);
+    cursor: pointer;
+    list-style: none;
+}
+
+.acordeon summary::-webkit-details-marker {
+    display: none;
+}
+
+.acordeon summary::after {
+    content: "▾";
+    transition: transform 0.25s ease;
+}
+
+.acordeon details[open] summary::after {
+    transform: rotate(180deg);
+}
+
+.acordeon summary:hover {
+    text-decoration: underline;
+}
+
+.acordeon .leer-menos,
+.acordeon details[open] .leer-mas {
+    display: none;
+}
+
+.acordeon details[open] .leer-menos {
+    display: inline;
+}
+
+.acordeon details p {
+    margin-top: 0.6rem;
+    opacity: 0.85;
+    animation: desplegar 0.3s ease;
+}
+
+@keyframes desplegar {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 0.85; transform: translateY(0); }
+}
+
 /* ===== Contenido ===== */
 .contenido {
     flex: 1;
-    min-width: 0; /* evita que el marquee ensanche la página */
+    min-width: 0;
+    margin-left: 240px;
     padding: 3rem 4rem;
+    transition: margin-left 0.35s ease;
+}
+
+body.menu-cerrado .contenido {
+    margin-left: 0;
+    padding-left: 6rem;
 }
 
 /* Portada */
@@ -799,28 +948,15 @@ html {
 
 /* ===== Móvil ===== */
 @media (max-width: 800px) {
-    body {
-        flex-direction: column;
+    /* En móvil el menú se superpone al contenido */
+    .contenido,
+    body.menu-cerrado .contenido {
+        margin-left: 0;
+        padding: 5.5rem 1.25rem 2rem;
     }
 
     .menu-lateral {
-        width: 100%;
-        height: auto;
-        position: static;
-        gap: 1rem;
-    }
-
-    .menu-lateral ul {
-        flex-direction: row;
-        flex-wrap: wrap;
-    }
-
-    .direccion {
-        display: none;
-    }
-
-    .contenido {
-        padding: 2rem 1.5rem;
+        width: 260px;
     }
 
     .portada {
