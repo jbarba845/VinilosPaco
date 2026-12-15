@@ -380,3 +380,115 @@ a:focus-visible {
         max-width: 280px;
     }
 }
+
+/* ===== Secciones nuevas: catálogo, novedades, sobre nosotros, contacto ===== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.seccion {
+    padding: 4rem 3rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    scroll-margin-top: 1rem;
+}
+
+.seccion h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.seccion h3 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+}
+
+.seccion p {
+    font-family: 'Literata', serif;
+    line-height: 1.7;
+    max-width: 65ch;
+}
+
+.seccion-intro {
+    opacity: 0.75;
+    margin-bottom: 2rem;
+}
+
+/* Catálogo */
+.catalogo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.disco-card {
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s ease;
+}
+
+.disco-card:hover {
+    transform: translateY(-4px);
+}
+
+.disco {
+    --etiqueta: #E9B949;
+    width: 140px;
+    aspect-ratio: 1;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle, #151515 0 4%, var(--etiqueta) 4% 30%, transparent 30%),
+        repeating-radial-gradient(circle, #151515 0 2px, #222 2px 4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.disco-card h3 {
+    font-size: 1.05rem;
+    margin: 0 0 0.25rem;
+}
+
+.disco-artista {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    margin: 0 auto 0.5rem;
+}
+
+.disco-precio {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin: 0 auto;
+}
+
+/* Novedades */
+.novedades-lista {
+    list-style: none;
+    padding: 0;
+    font-family: 'Literata', serif;
+}
+
+.novedades-lista li {
+    padding: 0.9rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Contacto */
+.contacto-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+}
+
+.contacto-grid a {
+    color: inherit;
+    font-weight: 600;
+}
+
+@media (max-width: 700px) {
+    .seccion {
+        padding: 3rem 1.25rem;
+    }
+}
