@@ -493,18 +493,50 @@ html {
 .novedades-lista {
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.5rem;
 }
 
 .novedades-lista li {
     display: flex;
-    align-items: flex-start;
-    gap: 1rem;
-    padding: 1.25rem;
+    flex-direction: column;
+    overflow: hidden;
     background-color: #fff;
-    border-left: 4px solid var(--azul-tinta);
-    border-radius: 6px;
+    border-bottom: 4px solid var(--azul-tinta);
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.novedades-lista li:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(29, 43, 90, 0.18);
+}
+
+.novedad-imagen {
+    position: relative;
+    padding: 1.25rem 1.25rem 0.75rem;
+    background-color: rgba(233, 185, 73, 0.18);
+}
+
+.novedad-imagen img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.novedades-lista li:hover .novedad-imagen img {
+    transform: translateX(6px);
+}
+
+.novedad-imagen .etiqueta-nuevo {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+}
+
+.novedad-texto {
+    padding: 1rem 1.25rem 1.25rem;
 }
 
 .novedades-lista strong {
@@ -537,6 +569,7 @@ html {
     color: var(--azul-tinta);
     background-color: var(--mostaza);
     border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
 /* ===== Historia ===== */
@@ -558,6 +591,50 @@ html {
     height: 100%;
     border: none;
     border-radius: 6px;
+}
+
+/* ===== Nueva sección: Queen en vídeo ===== */
+.video-gif-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.video-gif-grid .video {
+    max-width: none;
+    margin-top: 0;
+    background-color: var(--negro);
+    border-radius: 6px;
+}
+
+.gif-queen {
+    margin: 0;
+    padding: 0.75rem;
+    background-color: var(--negro);
+    border: 1px solid var(--dorado);
+    border-radius: 6px;
+}
+
+.gif-queen img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.gif-queen figcaption {
+    margin-top: 0.6rem;
+    font-family: var(--fuente-coleccion);
+    font-style: italic;
+    text-align: center;
+    color: var(--dorado);
+}
+
+@media (max-width: 1000px) {
+    .video-gif-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* ===== Sección oscura (Sobre nosotros) ===== */
@@ -861,6 +938,14 @@ html {
     color: var(--dorado);
 }
 
+.pie-legal {
+    padding: 1rem 2rem;
+    font-size: 0.8rem;
+    text-align: center;
+    opacity: 0.7;
+    border-top: 1px solid rgba(201, 162, 39, 0.4);
+}
+
 /* ===== Móvil ===== */
 @media (max-width: 800px) {
     /* En móvil el menú se superpone al contenido */
@@ -885,6 +970,78 @@ html {
 
     .portada-imagen img {
         max-width: 280px;
+    }
+}
+
+/* ===== Título marquee ===== */
+.marquee {
+    margin-top: 3rem;
+    padding: 1.1rem 0;
+    overflow: hidden;
+    background-color: var(--azul-tinta);
+    border-top: 3px solid var(--negro);
+    border-bottom: 3px solid var(--negro);
+    border-radius: 4px;
+    box-shadow: 0 12px 30px rgba(29, 43, 90, 0.25);
+}
+
+.marquee-pista {
+    display: flex;
+    width: max-content;
+    animation: desplazar-marquee 35s linear infinite;
+}
+
+.marquee:hover .marquee-pista {
+    animation-play-state: paused;
+}
+
+.marquee-grupo {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    padding-right: 2.5rem;
+}
+
+.marquee-texto {
+    font-family: var(--fuente-titulos);
+    font-weight: 800;
+    font-size: clamp(1.3rem, 2.5vw, 2rem);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--papel);
+}
+
+.marquee-texto-alt {
+    font-family: var(--fuente-coleccion);
+    font-style: italic;
+    font-weight: 700;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--mostaza);
+}
+
+/* Separador: un mini vinilo que gira */
+.marquee-disco {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle, var(--negro-disco) 0 8%, var(--mostaza) 8% 34%, transparent 34%),
+        repeating-radial-gradient(circle, #151515 0 2px, #2a2a2a 2px 3px);
+    animation: girar 3s linear infinite;
+}
+
+@keyframes desplazar-marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee-pista,
+    .marquee-disco {
+        animation: none;
     }
 }
 

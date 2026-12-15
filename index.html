@@ -88,6 +88,40 @@
             </figure>
         </section>
 
+        <!-- Título marquee: frase que se desplaza de forma continua -->
+        <div class="marquee" role="marquee" aria-label="Discos con historia. Primeras ediciones. Vinilos revisados uno a uno. Envío en 24 horas. Compramos tu colección. Desde 2009 en Valencia.">
+            <div class="marquee-pista" aria-hidden="true">
+                <div class="marquee-grupo">
+                    <span class="marquee-texto">Discos con historia</span>
+                    <span class="marquee-disco"></span>
+                    <span class="marquee-texto marquee-texto-alt">Primeras ediciones</span>
+                    <span class="marquee-disco"></span>
+                    <span class="marquee-texto">Vinilos revisados uno a uno</span>
+                    <span class="marquee-disco"></span>
+                    <span class="marquee-texto marquee-texto-alt">Envío en 24 horas</span>
+                    <span class="marquee-disco"></span>
+                    <span class="marquee-texto">Compramos tu colección</span>
+                    <span class="marquee-disco"></span>
+                    <span class="marquee-texto marquee-texto-alt">Desde 2009 en Valencia</span>
+                    <span class="marquee-disco"></span>
+                </div>
+                <div class="marquee-grupo">
+                    <span class="marquee-texto">Discos con historia</span>
+                    <span class="marquee-disco"></span>
+                    <span class="marquee-texto marquee-texto-alt">Primeras ediciones</span>
+                    <span class="marquee-disco"></span>
+                    <span class="marquee-texto">Vinilos revisados uno a uno</span>
+                    <span class="marquee-disco"></span>
+                    <span class="marquee-texto marquee-texto-alt">Envío en 24 horas</span>
+                    <span class="marquee-disco"></span>
+                    <span class="marquee-texto">Compramos tu colección</span>
+                    <span class="marquee-disco"></span>
+                    <span class="marquee-texto marquee-texto-alt">Desde 2009 en Valencia</span>
+                    <span class="marquee-disco"></span>
+                </div>
+            </div>
+        </div>
+
         <!-- Catálogo -->
         <section class="seccion" id="catalogo">
             <header class="seccion-cabecera">
@@ -144,32 +178,44 @@
             </header>
             <ul class="novedades-lista">
                 <li>
-                    <span class="etiqueta-nuevo">Nuevo</span>
-                    <div>
+                    <figure class="novedad-imagen">
+                        <img src="img/novedad-kind-of-blue.svg" alt="Funda y vinilo de Kind of Blue">
+                        <span class="etiqueta-nuevo">Nuevo</span>
+                    </figure>
+                    <div class="novedad-texto">
                         <strong>Kind of Blue</strong>
                         <span class="novedad-artista">Miles Davis</span>
                         <p>Reedición en vinilo de 180 g.</p>
                     </div>
                 </li>
                 <li>
-                    <span class="etiqueta-nuevo">Nuevo</span>
-                    <div>
+                    <figure class="novedad-imagen">
+                        <img src="img/novedad-blue.svg" alt="Funda y vinilo de Blue">
+                        <span class="etiqueta-nuevo">Nuevo</span>
+                    </figure>
+                    <div class="novedad-texto">
                         <strong>Blue</strong>
                         <span class="novedad-artista">Joni Mitchell</span>
                         <p>Prensada americana de 1971.</p>
                     </div>
                 </li>
                 <li>
-                    <span class="etiqueta-nuevo">Nuevo</span>
-                    <div>
+                    <figure class="novedad-imagen">
+                        <img src="img/novedad-london-calling.svg" alt="Funda y vinilo de London Calling">
+                        <span class="etiqueta-nuevo">Nuevo</span>
+                    </figure>
+                    <div class="novedad-texto">
                         <strong>London Calling</strong>
                         <span class="novedad-artista">The Clash</span>
                         <p>Doble LP con encarte original.</p>
                     </div>
                 </li>
                 <li>
-                    <span class="etiqueta-nuevo">Nuevo</span>
-                    <div>
+                    <figure class="novedad-imagen">
+                        <img src="img/novedad-random-access-memories.svg" alt="Funda y vinilo de Random Access Memories">
+                        <span class="etiqueta-nuevo">Nuevo</span>
+                    </figure>
+                    <div class="novedad-texto">
                         <strong>Random Access Memories</strong>
                         <span class="novedad-artista">Daft Punk</span>
                         <p>Edición 10.º aniversario.</p>
@@ -197,6 +243,24 @@
             </p>
             <div class="video">
                 <iframe src="https://www.youtube.com/embed/fJ9rUzIMcZQ" title="Queen - Bohemian Rhapsody (vídeo oficial)" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- Nueva sección: Queen en vídeo -->
+        <section class="seccion" id="queen-en-video">
+            <header class="seccion-cabecera">
+                <span class="antetitulo">Dale al play</span>
+                <h2>Queen en vídeo</h2>
+                <p class="seccion-intro">Grabado en Bruselas en 1979, uno de sus temas más celebrados, y el tocadiscos de la tienda listo para sonar.</p>
+            </header>
+            <div class="video-gif-grid">
+                <div class="video">
+                    <iframe src="https://www.youtube.com/embed/HgzGwKwLmgM" title="Queen - Don't Stop Me Now (vídeo oficial)" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <figure class="gif-queen">
+                    <img src="img/queen-vinilo.gif" alt="Animación de un tocadiscos girando un vinilo de Queen">
+                    <figcaption>Sonando ahora en Surco Lento</figcaption>
+                </figure>
             </div>
         </section>
 
@@ -323,6 +387,7 @@
                     <p class="pie-horario">Lunes a sábado, de 10:00 a 20:00</p>
                 </div>
             </div>
+            <p class="pie-legal">© 2026 Surco Lento · Todos los derechos reservados</p>
         </footer>
 
     </main>
