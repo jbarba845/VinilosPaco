@@ -49,7 +49,9 @@ a:focus-visible {
     flex-direction: column;
     gap: 2.5rem;
     padding: 5.5rem 1.5rem 2rem;
-    background-color: var(--azul-tinta);
+    overflow-y: auto;
+    background-color: var(--negro);
+    border-right: 3px solid var(--dorado);
     color: var(--papel);
     box-shadow: 4px 0 24px rgba(0, 0, 0, 0.25);
     transition: transform 0.35s ease, box-shadow 0.35s ease;
@@ -160,6 +162,75 @@ body:not(.menu-cerrado) .boton-menu .barra:nth-child(3) {
     font-size: 0.85rem;
     line-height: 1.5;
     opacity: 0.7;
+}
+
+/* Acordeón "leer más" */
+.acordeon {
+    padding: 1rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    border: 1px solid rgba(201, 162, 39, 0.4);
+    border-radius: 6px;
+}
+
+.acordeon-titulo {
+    margin-bottom: 0.3rem;
+    font-family: var(--fuente-coleccion);
+    font-size: 1.1rem;
+    color: var(--dorado);
+}
+
+.acordeon details {
+    margin-top: 0.6rem;
+}
+
+.acordeon summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--mostaza);
+    cursor: pointer;
+    list-style: none;
+}
+
+.acordeon summary::-webkit-details-marker {
+    display: none;
+}
+
+.acordeon summary::after {
+    content: "▾";
+    transition: transform 0.25s ease;
+}
+
+.acordeon details[open] summary::after {
+    transform: rotate(180deg);
+}
+
+.acordeon summary:hover {
+    text-decoration: underline;
+}
+
+.acordeon .leer-menos,
+.acordeon details[open] .leer-mas {
+    display: none;
+}
+
+.acordeon details[open] .leer-menos {
+    display: inline;
+}
+
+.acordeon details p {
+    margin-top: 0.6rem;
+    opacity: 0.85;
+    animation: desplegar 0.3s ease;
+}
+
+@keyframes desplegar {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 0.85; transform: translateY(0); }
 }
 
 /* ===== Contenido ===== */
