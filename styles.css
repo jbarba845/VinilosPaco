@@ -759,6 +759,78 @@ html {
     }
 }
 
+/* ===== Título marquee ===== */
+.marquee {
+    margin-top: 3rem;
+    padding: 1.1rem 0;
+    overflow: hidden;
+    background-color: var(--azul-tinta);
+    border-top: 3px solid var(--negro);
+    border-bottom: 3px solid var(--negro);
+    border-radius: 4px;
+    box-shadow: 0 12px 30px rgba(29, 43, 90, 0.25);
+}
+
+.marquee-pista {
+    display: flex;
+    width: max-content;
+    animation: desplazar-marquee 35s linear infinite;
+}
+
+.marquee:hover .marquee-pista {
+    animation-play-state: paused;
+}
+
+.marquee-grupo {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    padding-right: 2.5rem;
+}
+
+.marquee-texto {
+    font-family: var(--fuente-titulos);
+    font-weight: 800;
+    font-size: clamp(1.3rem, 2.5vw, 2rem);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--papel);
+}
+
+.marquee-texto-alt {
+    font-family: var(--fuente-coleccion);
+    font-style: italic;
+    font-weight: 700;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--mostaza);
+}
+
+/* Separador: un mini vinilo que gira */
+.marquee-disco {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle, var(--negro-disco) 0 8%, var(--mostaza) 8% 34%, transparent 34%),
+        repeating-radial-gradient(circle, #151515 0 2px, #2a2a2a 2px 3px);
+    animation: girar 3s linear infinite;
+}
+
+@keyframes desplazar-marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee-pista,
+    .marquee-disco {
+        animation: none;
+    }
+}
+
 /* ===== Móvil: secciones ===== */
 @media (max-width: 800px) {
     .seccion {
