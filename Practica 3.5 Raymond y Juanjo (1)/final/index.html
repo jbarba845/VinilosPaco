@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surco Lento · Oferta Queen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700;800&family=Literata:wght@400;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Menú lateral -->
+    <aside class="menu-lateral">
+        <a href="#" class="logo">Surco<br>Lento</a>
+        <nav>
+            <ul>
+                <li><a href="#" class="activo">Inicio</a></li>
+                <li><a href="#">Catálogo</a></li>
+                <li><a href="#">Novedades</a></li>
+                <li><a href="#sobre-nosotros">Sobre nosotros</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+        <p class="direccion">C/ de la Aguja, 33<br>Valencia</p>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="contenido">
+
+        <section class="portada">
+            <div class="portada-texto">
+                <h1>Pieza única: primera edición de A Night at the Opera</h1>
+                <p class="descripcion">
+                    En 1975 Queen se encerró en el estudio para grabar su álbum más ambicioso, el
+                    disco que contiene "Bohemian Rhapsody" y que los convirtió en leyenda. Este
+                    ejemplar es una prensada británica original de EMI, con su funda y el encarte de
+                    letras de la época: una edición muy buscada y cada vez más difícil de encontrar.
+                </p>
+                <ul class="caracteristicas">
+                    <li>Vinilo revisado y limpio: suena sin saltos ni ruidos.</li>
+                    <li>Funda en muy buen estado y encarte original con las letras.</li>
+                    <li>Envío en 24 horas con embalaje especial para vinilos.</li>
+                </ul>
+                <div class="precio-bloque">
+                    <p class="precio-antes">Antes 229 €</p>
+                    <p class="precio">189 €</p>
+                    <span class="precio-nota">Ejemplar único en tienda</span>
+                    <a href="#" class="boton-comprar">Comprar ahora</a>
+                </div>
+            </div>
+            <figure class="portada-imagen">
+                <img src="img/vinilo-queen.svg" alt="Vinilo de A Night at the Opera de Queen">
+            </figure>
+        </section>
+
+        <section class="historia" id="historia">
+            <h2>La historia de Queen</h2>
+            <p>
+                Queen nació en Londres en 1970, cuando Freddie Mercury se unió a Brian May y
+                Roger Taylor. Un año después llegó el bajista John Deacon y la formación
+                quedó cerrada. Su mezcla de rock, ópera y grandes coros los hizo únicos.
+            </p>
+            <p>
+                En 1975 publicaron A Night at the Opera, un disco muy ambicioso para la época.
+                Su single "Bohemian Rhapsody", de casi seis minutos, estuvo nueve semanas en el
+                número 1 en Reino Unido. Su actuación en el Live Aid de 1985 todavía se recuerda
+                como uno de los mejores directos de la historia del rock.
+            </p>
+            <div class="video">
+                <iframe src="https://www.youtube.com/embed/fJ9rUzIMcZQ" title="Queen - Bohemian Rhapsody (vídeo oficial)" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <footer class="pie">
+            <div class="pie-oferta">
+                <form class="pie-form">
+                    <label for="email">¿Quieres más ofertas como esta? Déjanos tu correo</label>
+                    <div class="pie-form-fila">
+                        <input type="email" id="email" placeholder="tu@correo.com" required>
+                        <button type="submit">Quiero ofertas</button>
+                    </div>
+                </form>
+            </div>
+            <div class="pie-columnas">
+                <div class="pie-marca">
+                    <div class="pie-marca-fila">
+                    <svg class="minilogo" viewBox="0 0 40 40" aria-hidden="true">
+                        <circle cx="20" cy="20" r="19" fill="#151515"/>
+                        <circle cx="20" cy="20" r="13" fill="none" stroke="#333" stroke-width="1"/>
+                        <circle cx="20" cy="20" r="7" fill="#E9B949"/>
+                        <circle cx="20" cy="20" r="1.5" fill="#151515"/>
+                    </svg>
+                        <span>Surco Lento</span>
+                    </div>
+                    <p class="pie-lema">Discos con historia desde 2009</p>
+                    <p class="pie-envio">Envío gratis y embalaje especial para vinilos</p>
+                </div>
+                <div>
+                    <h3>Síguenos</h3>
+                    <ul class="pie-redes">
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">YouTube</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Horario</h3>
+                    <p class="pie-horario">Lunes a sábado, de 10:00 a 20:00</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surco Lento · Oferta Queen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:wght@400;700;800&family=Inter:wght@400;600&family=Literata:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Menú lateral -->
+    <aside class="menu-lateral">
+        <a href="#" class="logo">Surco<br>Lento</a>
+        <nav>
+            <ul>
+                <li><a href="#" class="activo">Inicio</a></li>
+                <li><a href="#">Catálogo</a></li>
+                <li><a href="#">Novedades</a></li>
+                <li><a href="#sobre-nosotros">Sobre nosotros</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+        <p class="direccion">C/ de la Aguja, 33<br>Valencia</p>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="contenido">
+
+        <section class="portada">
+            <div class="portada-texto">
+                <h1>Llévate a casa la leyenda de Queen</h1>
+                <div class="precio-bloque">
+                    <p class="precio-antes">Antes 229 €</p>
+                    <p class="precio">189 €</p>
+                    <a href="#" class="boton-comprar">Comprar ahora</a>
+                </div>
+                <ul class="caracteristicas">
+                    <li>Primera edición original de 1975 de A Night at the Opera.</li>
+                    <li>Vinilo revisado y limpio: suena sin saltos ni ruidos.</li>
+                    <li>Funda en muy buen estado y encarte original con las letras.</li>
+                    <li>Envío en 24 horas con embalaje especial para vinilos.</li>
+                </ul>
+            </div>
+            <figure class="portada-imagen">
+                <img src="img/vinilo-queen.svg" alt="Vinilo de A Night at the Opera de Queen">
+            </figure>
+        </section>
+
+        <section class="historia" id="historia">
+            <h2>La historia de Queen</h2>
+            <p>
+                Queen nació en Londres en 1970, cuando Freddie Mercury se unió a Brian May y
+                Roger Taylor. Un año después llegó el bajista John Deacon y la formación
+                quedó cerrada. Su mezcla de rock, ópera y grandes coros los hizo únicos.
+            </p>
+            <p>
+                En 1975 publicaron A Night at the Opera, un disco muy ambicioso para la época.
+                Su single "Bohemian Rhapsody", de casi seis minutos, estuvo nueve semanas en el
+                número 1 en Reino Unido. Su actuación en el Live Aid de 1985 todavía se recuerda
+                como uno de los mejores directos de la historia del rock.
+            </p>
+            <div class="video">
+                <iframe src="https://www.youtube.com/embed/fJ9rUzIMcZQ" title="Queen - Bohemian Rhapsody (vídeo oficial)" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <footer class="pie">
+            <div class="pie-marca">
+                <svg class="minilogo" viewBox="0 0 40 40" aria-hidden="true">
+                    <circle cx="20" cy="20" r="19" fill="#151515"/>
+                    <circle cx="20" cy="20" r="13" fill="none" stroke="#333" stroke-width="1"/>
+                    <circle cx="20" cy="20" r="7" fill="#E9B949"/>
+                    <circle cx="20" cy="20" r="1.5" fill="#151515"/>
+                </svg>
+                <span>Surco Lento</span>
+            </div>
+            <form class="pie-form">
+                <label for="email">Avísame de nuevas ofertas</label>
+                <div class="pie-form-fila">
+                    <input type="email" id="email" placeholder="tu@correo.com" required>
+                    <button type="submit">Enviar</button>
+                </div>
+            </form>
+            <ul class="pie-redes">
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">YouTube</a></li>
+            </ul>
+            <p class="pie-horario">Tienda abierta de lunes a sábado, de 10:00 a 20:00</p>
+            <p class="pie-envio">Envío gratis y embalaje especial para vinilos</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
